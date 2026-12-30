@@ -1,10 +1,11 @@
 # Game Dev Studio
 
-A game-making tool that runs in the browser. Build levels on a stage that is 3840 x 2160 pixels per screen, give each piece a behaviour, play-test at up to 4K, and export the game.
+A game-making tool that runs in the browser, for 2D and 3D. Build levels of both kinds in one game, play them on the spot at up to 4K, and export the game.
 
 Produced by Jack Orville Rose Jr.
 
-- `index.html` is the whole app in one page. Open it, or host this folder.
+- `index.html` is the app. Open it, or host this folder.
+- `engine3d/` holds the 3D engine, its models and pictures. It loads the first time a 3D level is opened.
 - `fonts/` holds local copies of Barlow Semi Condensed and JetBrains Mono (SIL Open Font License), so nothing is fetched from another site.
 - `art/` holds the cover, banner, icon and screenshots the library shows.
 - `src/` and `build.sh` are the source parts and the script that joins them. The page here differs from a plain build in one way: its font link is swapped for the local `fonts/` files.
